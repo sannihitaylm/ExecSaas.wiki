@@ -33,19 +33,18 @@ Discussing the code in detail and how it works and how its deployed to GAE
 
 Index.jsp: Here is where you can upload a picture and all of the stylings for the initial application page is here.
 
-<img width="1347" alt="Screen Shot 2021-04-10 at 11 31 09 AM" src="https://user-images.githubusercontent.com/65356966/114280904-4d1ed880-99f0-11eb-97e5-3444f2f56982.png">
-
+![Screen Shot 2021-04-14 at 6 59 48 PM](https://user-images.githubusercontent.com/65356966/114803086-ade14480-9d53-11eb-844e-37a5c8fee144.png)
 labels.jsp: The results for the Upload.java are redirected to this view page and the styling is added here for the second page.
 
-![Screen Shot 2021-04-10 at 11 34 56 AM](https://user-images.githubusercontent.com/65356966/114281009-cc141100-99f0-11eb-88fa-b2fdad8d5aaa.png)
-
+![Screen Shot 2021-04-14 at 7 00 06 PM](https://user-images.githubusercontent.com/65356966/114803136-c81b2280-9d53-11eb-8513-f9941959da2f.png)
 
 Upload.java: This is a servlet that receives a request. After this request has been received it's modified as blob bytes, which is then processed in a method to fetch using the google cloud vision API.
 
 ## Deployed to GAE:
 The following screenshots show how the application has been deployed to the Google App Engine.
-1)![gae2](https://user-images.githubusercontent.com/65356966/114281877-ccfb7180-99f5-11eb-93e2-665d6cb93d17.png)
+1)![Screen Shot 2021-04-14 at 7 20 08 PM](https://user-images.githubusercontent.com/65356966/114804678-8b9cf600-9d56-11eb-980a-f114fb534917.png)
 
-2)![gae3](https://user-images.githubusercontent.com/65356966/114281880-cf5dcb80-99f5-11eb-9cd2-8d1fea7c6f53.png)
+2)
+![Screen Shot 2021-04-14 at 7 20 17 PM](https://user-images.githubusercontent.com/65356966/114804703-948dc780-9d56-11eb-88df-baad00ef185d.png)
 
-3)![GAE 1](https://user-images.githubusercontent.com/65356966/114281876-cb31ae00-99f5-11eb-85c7-f383f7ce703c.png)
+3)![Screen Shot 2021-04-14 at 7 19 22 PM](https://user-images.githubusercontent.com/65356966/114804723-9ce60280-9d56-11eb-8ba0-fe86fade6206.png)
