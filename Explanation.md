@@ -42,9 +42,13 @@ Upload.java: This is a servlet that receives a request. After this request has b
 
 ## Deployed to GAE:
 The following screenshots show how the application has been deployed to the Google App Engine.
-1)![Screen Shot 2021-04-14 at 7 20 08 PM](https://user-images.githubusercontent.com/65356966/114804678-8b9cf600-9d56-11eb-980a-f114fb534917.png)
+1) Right-click on the project in Eclipse IDE and select 'Deploy to App Engine Standard'
+![Screen Shot 2021-04-14 at 7 20 08 PM](https://user-images.githubusercontent.com/65356966/114804678-8b9cf600-9d56-11eb-980a-f114fb534917.png)
 
-2)
+2) Select the project that has been created for label extraction which you already created one to enable Vision API in Google Cloud Platform.
+
 ![Screen Shot 2021-04-14 at 7 20 17 PM](https://user-images.githubusercontent.com/65356966/114804703-948dc780-9d56-11eb-88df-baad00ef185d.png)
 
-3)![Screen Shot 2021-04-14 at 7 19 22 PM](https://user-images.githubusercontent.com/65356966/114804723-9ce60280-9d56-11eb-8ba0-fe86fade6206.png)
+3) Once the deployment is success, the Eclipse IDE console states: 'Deployed service [default] to: {URL}' which will be our URL.
+
+![Screen Shot 2021-04-14 at 7 19 22 PM](https://user-images.githubusercontent.com/65356966/114804723-9ce60280-9d56-11eb-8ba0-fe86fade6206.png)
