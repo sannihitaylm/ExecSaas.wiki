@@ -4,13 +4,13 @@ Welcome to the ExecSaas wiki!
 https://vision-api-310323.wl.r.appspot.com/
 
 ### Link to application: 
-https://github.com/sannihitaylm/ExecSaas/wiki/Link-to-the-application
+[Click here!](https://github.com/sannihitaylm/ExecSaas/wiki/Link-to-the-application)
 
 ### Demonstration: 
-https://github.com/sannihitaylm/ExecSaas/wiki/Demonstration
+[Click here!](https://github.com/sannihitaylm/ExecSaas/wiki/Demonstration)
 
 ### Explanation: 
-https://github.com/sannihitaylm/ExecSaas/wiki/Explanation
+[Click here!](https://github.com/sannihitaylm/ExecSaas/wiki/Explanation)
 
 ### State of the system: 
-https://github.com/sannihitaylm/ExecSaas/wiki/State-of-system
+[Click here!](https://github.com/sannihitaylm/ExecSaas/wiki/State-of-system)
