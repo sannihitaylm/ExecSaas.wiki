@@ -1,7 +1,7 @@
 1) Page one: Showing the initial page wherein a picture can be uploaded.
-<img width="1347" alt="Screen Shot 2021-04-10 at 11 31 09 AM" src="https://user-images.githubusercontent.com/65356966/114280904-4d1ed880-99f0-11eb-97e5-3444f2f56982.png">
+![Screen Shot 2021-04-14 at 6 59 48 PM](https://user-images.githubusercontent.com/65356966/114803086-ade14480-9d53-11eb-844e-37a5c8fee144.png)
 
 2) Page two: Here the labels for the pictures are analyzed using the Google vision API and the labels are showing as a list.
 
-![Screen Shot 2021-04-10 at 11 34 56 AM](https://user-images.githubusercontent.com/65356966/114281009-cc141100-99f0-11eb-88fa-b2fdad8d5aaa.png)
+![Screen Shot 2021-04-14 at 7 00 06 PM](https://user-images.githubusercontent.com/65356966/114803136-c81b2280-9d53-11eb-8513-f9941959da2f.png)
 
