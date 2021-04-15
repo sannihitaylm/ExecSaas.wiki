@@ -31,6 +31,11 @@ Discussing the code in detail and how it works and how its deployed to GAE
 
 ## About the application access pages along with the correlated servlets.
 
+1. In Java servlet, we imported BlobstoreService which allows us to manage the creation and serving of large, immutable blobs to users and created blobKey for google storage file 
+2. We have created an absolute URL using “createUploadUrl”  that can be used by a user to asynchronously upload a large blob.
+3. getUploads method will return the blob key for any files that were uploaded, keyed by the upload form "name" field
+4. When blob is not null we’ve stored image url and labels of image along with image blob and redirected this stored blob to jsp file so that we can import in jsp and display image and labels of an image.
+
 Index.jsp: Here is where you can upload a picture and all of the stylings for the initial application page is here.
 
 ![Screen Shot 2021-04-14 at 6 59 48 PM](https://user-images.githubusercontent.com/65356966/114803086-ade14480-9d53-11eb-844e-37a5c8fee144.png)
