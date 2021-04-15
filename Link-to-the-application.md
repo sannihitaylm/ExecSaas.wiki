@@ -1,3 +1,3 @@
 Here is the following link to our application:
 
-https://thesaasproj.wl.r.appspot.com/
+ https://vision-api-310323.wl.r.appspot.com/
